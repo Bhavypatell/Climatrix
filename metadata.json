@@ -1,0 +1,7 @@
+{
+  "name": "CliMatrix_new",
+  "description": "An immersive, gesture-controlled climate tipping point simulator using Three.js and MediaPipe.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
